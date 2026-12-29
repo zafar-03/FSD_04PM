@@ -1,0 +1,42 @@
+Step : 1 
+    Download MongoDB Compass
+Step : 2 
+    Verify It's Successfully Download or Not.
+    - mongodb://127.0.0.1:27017/
+            or 
+    - mongodb://localhost:27017/
+    
+=======================================
+=> How to Connect MongoDB Compass with our Server.
+
+step : 1 
+    - we need mongoose library.
+    - install mongoose using npm command    
+        npm i mongoose
+
+step : 2 
+    import mongoose in your file.
+
+step : 3 
+    Connect with MongoDB Compass.
+
+=======================================
+How to Create a Collection(Table) in MongoDB Compass.
+
+step : 1
+    implement create a Schema(Blueprint).
+    mongoose.Schema({});
+
+step : 2 
+    assign Schema in to a Variable.
+
+step : 3 
+    create a Model using mongoose.model
+
+
+student
+students
+
+
+faculty
+faculties

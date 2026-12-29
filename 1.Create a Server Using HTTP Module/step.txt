@@ -1,0 +1,27 @@
+step 1 : import HTTP module
+    ES5 :
+        const http = require("http");
+
+    ES6 :
+        import http from "http";
+
+----------------------------------------
+step 2 : create a Server Code   : must assign variable 
+const server = http.createServer((request,response)=>{
+    
+});
+----------------------------------------
+step 3 : send response 
+        1. set Response type.
+        2. send data
+----------------------------------------
+step 4 : allocate location (allocate port number) 
+    server.listen(3000);
+----------------------------------------
+step 5: run Code 
+    node filename.js
+
+----------------------------------
+step 6 : open in a Browser
+    http://localhost:3000/
+    http://127.0.0.1:3000/

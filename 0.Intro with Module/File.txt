@@ -1,0 +1,20 @@
+What Module ? 
+1. Local Module  : User Defined Module : Custom Module
+    : calculator.js   --> file1.js
+
+
+2. Core Module : In-Built Module : Language Defined Module 
+    Ex. os module ,fs module, http module  etc ....
+
+3. Third Party Module : Outer Module : Online Module
+
+
+
+
+==========================
+Package Manager :
+    1. NPM : Node Package Manager   (Most)
+    2. YARN : 
+
+Pacakge Executer :
+    1. NPX : Node Package Executer  

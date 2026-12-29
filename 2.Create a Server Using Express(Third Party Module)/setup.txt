@@ -1,0 +1,47 @@
+Note : 
+    you are redirect in your project folder.
+
+step 1 : Download express module
+        - npm i express
+            or
+        - npm install express
+
+
+step 2 : import express module in your main file
+    const express = require("express");
+
+step 3 : call "express" variable and assign all
+         thigs to "app" variable
+            const app = express();
+
+step 4 : Create a Route.
+        app.get("/",(request,response)=>{
+            response.send("This Our Home Page");
+        });
+
+step 5 : Assign Port No.
+        app.listen(3000);
+
+step 6 : run server.
+        cmd : node filename.js
+        or
+        npm run dev
+
+step 7 : http://localhost:3000/
+         http://127.0.0.1:3000/
+
+
+===============================
+auto restart : 
+step : 1
+Download nodemon
+    npm i nodemon
+        or
+    npm install nodemon
+
+step : 2
+setup package.json
+    npm init -y
+
+step : 3
+create a variable in package.json 
